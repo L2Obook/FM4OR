@@ -1,4 +1,4 @@
-# Foundation Models for Optimization and Reasoning
+# Foundation Models for Combinatorial Optimization and Reasoning
 
 ## Contents
 ### 1 Introduction
@@ -20,10 +20,10 @@
 ### 4 LLM as Designer for Heuristic Design and End-to-End Solution Reasoning
 - Zhiyuan Chu, Zikang Yu, Jiahai Wang*, et al., PAEvo: Plan-algorithm evolution with LLMs for automatic heuristic design, PPSN 2026.
 
-- AAAI 2027.
+- Zikang Yu, Jinbiao Chen, Jiahai Wang*, Jianpeng Zhou，Feasibility before optimality: Feasibility-aligned policy optimization for end-to-end LLM-based combinatorial optimization, AAAI 2027.
 
 ### 5 LLM as Coordinators for Solving-workflow Organization
-- AAAI 2027.
+- Zikang Yu, Jiahai Wang*, Jinbiao Chen, Zhanhong Fang, Junyi Luo, Yi Chen，Large language model-empowered co-evolutionary model merging for neural vehicle routing solvers, AAAI 2027.
   
 ### Part II Foundation Models for Reasoning
 ### 6 Internal Strategic/Policy Control for Reasoning (LLM Reasoning)
@@ -40,21 +40,16 @@
 
 - DGT: Efficient and reliable knowledge graph question answering via discriminative graph traversal, WISE 2026.
 
-- AAAI 2027.
-
 ### 8 Memory-Augmented Reasoning (Agentic Reasoning)
 - A LLM-based agent framework for knowledge graph question answering, COLING 2027.
 
 - LLM with graph memory for long-term memory question answering, COLING 2027.
 
-### 9 Multimodal Reasoning
-- AAAI 2027.
+### 9 Conclusions and Future Work: Towards Autonomous Intelligent Agents for Optimization and Reasoning
 
-### 10 Conclusions and Future Work: Towards Autonomous Intelligent Agents for Optimization and Reasoning
+#### 9.1 Summary: From the Perspective of Self-evolving Agent
 
-#### 10.1 Summary: From the Perspective of Self-evolving Agent
-
-#### 10.2 Future Work: From Self-evolving Agents to Next-generation Agentic Intelligence
+#### 9.2 Future Work: From Self-evolving Agents to Next-generation Agentic Intelligence
 
 
 ### Resources: 
