@@ -26,24 +26,24 @@
 - Zikang Yu, Jiahai Wang*, Jinbiao Chen, Zhanhong Fang, Junyi Luo, Yi Chen，Large language model-empowered co-evolutionary model merging for neural vehicle routing solvers, AAAI 2027.
   
 ### Part II Foundation Models for Reasoning
-### 6 Internal Strategic/Policy Control for Reasoning (LLM Reasoning)
+### 6 LLM Reasoning
 - Zhaoyang Wang, Shaohan Huang, Yuxuan Liu, Jiahai Wang*, et al., Democratizing reasoning ability: Tailored learning from large language model, EMNLP 2023.
 
 - Jianpeng Zhou, Wanjun Zhong, Yanlin Wang, Jiahai Wang*, Adaptive-solver framework for dynamic strategy selection in large language model reasoning, Information Processing and Management, vol.62, no.3, 104052, May 2025.
 
 - Jianpeng Zhou, Qisheng Hu, Jiahai Wang*, Wenya Wang*, Policy-guided stepwise action planning for controllable LLM reasoning, ACL 2026 Findings.
 
-### 7 External Knowledge Graph Augmentation for Reasoning (Neural-Symbolic Reasoning)
+### 7 Neural-Symbolic Reasoning
 - Chenhui Liu, Jianpeng Zhou, Jiahai Wang*, Chain-of-relations: Faithful and efficient LLM reasoning over knowledge graphs via relation-centric exploration, ACL 2026 Findings.
-
-- Dynamic latent planning inside graph retrievers for knowledge graph question answering, COLING 2027.
 
 - DGT: Efficient and reliable knowledge graph question answering via discriminative graph traversal, WISE 2026.
 
-### 8 Memory-Augmented Reasoning (Agentic Reasoning)
-- A LLM-based agent framework for knowledge graph question answering, COLING 2027.
+- COLING 2027.
 
-- LLM with graph memory for long-term memory question answering, COLING 2027.
+### 8 Agentic Reasoning
+- DASFAA 2027.
+
+- ICML 2027.
 
 ### 9 Conclusions and Future Work: Towards Autonomous Intelligent Agents for Optimization and Reasoning
 
