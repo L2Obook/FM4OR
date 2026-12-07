@@ -24,6 +24,8 @@
 
 ### 5 LLM as Coordinators for Solving-workflow Organization
 - Zikang Yu, Jiahai Wang*, Jinbiao Chen, Zhanhong Fang, Junyi Luo, Yi Chen，Large language model-empowered co-evolutionary model merging for neural vehicle routing solvers, AAAI 2027.
+
+- ICML 2027.
   
 ### Part II Foundation Models for Reasoning
 ### 6 LLM Reasoning
@@ -39,6 +41,8 @@
 - DGT: Efficient and reliable knowledge graph question answering via discriminative graph traversal, WISE 2026.
 
 - COLING 2027.
+
+- IEEE TKDE 2027.
 
 ### 8 Agentic Reasoning
 - DASFAA 2027.
