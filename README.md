@@ -47,7 +47,7 @@
 ### 8 Agentic Reasoning
 - DASFAA 2027.
 
-- ICML 2027.
+- ACL 2027.
 
 ### 9 Conclusions and Future Work: Towards Autonomous Intelligent Agents for Optimization and Reasoning
 
